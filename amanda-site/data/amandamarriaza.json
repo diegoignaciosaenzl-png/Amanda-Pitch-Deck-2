@@ -1,0 +1,128 @@
+{
+  "profile": {
+    "handle": "@amandamarriaza",
+    "name": "AMANDA",
+    "tagline": "Inspo & Outfits · Santiago, Chile",
+    "bio": "Inspo & Outfits Santiago | Chile Engineering student",
+    "location": "Santiago, Chile 🇨🇱",
+    "avatar": "https://www.instagram.com/amandamarriaza/"
+  },
+  "metrics": {
+    "followers": 79000,
+    "following": 1551,
+    "posts_total": 374,
+    "engagement_rate": 4.6,
+    "avg_likes": 2102,
+    "avg_comments": 71
+  },
+  "audience": {
+    "female_pct": 78,
+    "male_pct": 22,
+    "age_18_24": 42,
+    "age_25_34": 35,
+    "age_35_44": 15,
+    "age_45_plus": 8,
+    "top_countries": ["Chile", "Argentina", "México", "Colombia", "España"]
+  },
+  "growth": {
+    "labels": ["Ago", "Sep", "Oct", "Nov", "Dic", "Ene", "Feb", "Mar"],
+    "followers": [98000, 103000, 108000, 112000, 116000, 119000, 122000, 125000],
+    "engagement": [3.9, 4.1, 4.3, 4.5, 4.6, 4.7, 4.8, 4.8]
+  },
+  "content_pillars": [
+    {
+      "id": "fashion",
+      "label": "Moda",
+      "emoji": "🤍",
+      "description": "Outfits del día, looks de temporada y guías de estilo. Contenido aspiracional con marcas locales e internacionales.",
+      "posts_pct": 45
+    },
+    {
+      "id": "lifestyle",
+      "label": "Lifestyle",
+      "emoji": "✨",
+      "description": "Rutinas, cafeterías, viajes y momentos cotidianos. Una ventana a su vida auténtica que conecta con la audiencia.",
+      "posts_pct": 30
+    },
+    {
+      "id": "beauty",
+      "label": "Beauty",
+      "emoji": "💄",
+      "description": "Skincare, maquillaje y cuidado personal. Reviews honestas y colaboraciones con marcas de lujo y masivas.",
+      "posts_pct": 25
+    }
+  ],
+  "collaborations": [
+    {
+      "brand": "Rapsodia",
+      "category": "Moda Femenina",
+      "description": "Campaña de colección con foco en moda bohemia y femenina.",
+      "deliverables": "3 Reels + Stories"
+    },
+    {
+      "brand": "Falabella",
+      "category": "Retail",
+      "description": "Lookbooks de temporada y campañas de nueva colección.",
+      "deliverables": "3 Reels + Stories"
+    },
+    {
+      "brand": "Paco Rabanne",
+      "category": "Perfumería",
+      "description": "Campaña Fame — perfume con actitud para el Día de la Madre.",
+      "deliverables": "2 Reels + 6 Stories"
+    },
+    {
+      "brand": "Sybilla",
+      "category": "Moda",
+      "description": "Embajadora oficial. Campañas de temporada y lanzamientos.",
+      "deliverables": "4 Reels + Stories"
+    },
+    {
+      "brand": "Tous",
+      "category": "Joyería & Accesorios",
+      "description": "Lifestyle con joyería integrada en outfits y rutinas diarias.",
+      "deliverables": "2 Reels + 4 Stories"
+    },
+    {
+      "brand": "Dior",
+      "category": "Lujo & Alta Moda",
+      "description": "Colaboración de lujo con foco en beauty y accesorios icónicos.",
+      "deliverables": "2 Reels + 6 Stories"
+    }
+  ],
+  "featured_posts": [
+    {
+      "type": "reel",
+      "views": "142K",
+      "likes": "8.4K",
+      "caption": "LOOK DE DOMINGO 🌧️ x @sybilla_chile",
+      "thumbnail": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80"
+    },
+    {
+      "type": "reel",
+      "views": "98K",
+      "likes": "5.2K",
+      "caption": "Blooming pink 💘 x @pacorabanne",
+      "thumbnail": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&q=80"
+    },
+    {
+      "type": "reel",
+      "views": "87K",
+      "likes": "4.9K",
+      "caption": "LOOKS de otoño 🍂 sweaters nuevos",
+      "thumbnail": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400&q=80"
+    }
+  ],
+  "rates": {
+    "currency": "USD",
+    "reel": "800 – 1.500",
+    "story_pack": "300 – 600",
+    "post_feed": "500 – 1.000",
+    "campaign_full": "2.500 – 5.000"
+  },
+  "contact": {
+    "email": "amandamarriazacollabs@gmail.com",
+    "instagram": "https://instagram.com/amandamarriaza",
+    "manager": "Contacto directo vía DM o email"
+  }
+}

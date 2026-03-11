@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand Decks — Media Kit Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/shared/css/base.css" />
+  <style>
+    body { min-height: 100vh; }
+
+    .index-hero {
+      padding: 120px 0 80px;
+      text-align: center;
+    }
+
+    .index-hero .label { margin-bottom: var(--space-lg); }
+    .index-hero .display { margin-bottom: var(--space-lg); }
+    .index-hero .body-text { margin: 0 auto; text-align: center; }
+
+    .index-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: var(--space-lg);
+      padding-bottom: var(--space-2xl);
+    }
+
+    .index-card__body .label { margin-bottom: var(--space-sm); }
+    .index-card__body .heading { margin-bottom: var(--space-sm); }
+    .index-card__body .body-text { font-size: 0.875rem; }
+
+    .index-card__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--border);
+    }
+
+    .index-arrow {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hover);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      transition: var(--transition-fast);
+    }
+
+    .index-card:hover .index-arrow {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--bg-primary);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: var(--space-xl) 0;
+      text-align: center;
+    }
+
+    footer p {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="grain-overlay"></div>
+
+  <main>
+    <section class="index-hero">
+      <div class="container">
+        <span class="label">Media Kit Studio</span>
+        <h1 class="display" style="margin-top:1rem">Brand<br><em style="font-style:italic;color:var(--accent-light)">Decks</em></h1>
+        <p class="body-text">Presentaciones interactivas para creadores de contenido.<br>Portfolios visuales que hablan por sí solos.</p>
+      </div>
+    </section>
+
+    <section style="padding-bottom: var(--space-2xl);">
+      <div class="container">
+        <div class="index-grid">
+
+          <!-- Amanda Marriaza Card -->
+          <a href="/brands/amandamarriaza/" class="index-card">
+            <div class="index-card__cover">
+              <img
+                src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800&q=80&fm=webp"
+                alt="Amanda Marriaza"
+                loading="lazy"
+              />
+            </div>
+            <div class="index-card__body">
+              <span class="label">Fashion · Lifestyle · Beauty</span>
+              <h2 class="heading" style="margin-top:0.5rem">Amanda Marriaza</h2>
+              <p class="body-text">Creadora de contenido lifestyle y moda basada en Santiago. Media kit interactivo con métricas, colaboraciones y portfolio visual.</p>
+              <div class="index-card__footer">
+                <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+                  <span class="tag tag--accent">125K followers</span>
+                  <span class="tag">4.8% ER</span>
+                </div>
+                <div class="index-arrow">→</div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Placeholder card 2 -->
+          <div class="index-card" style="opacity:0.4;cursor:default;pointer-events:none">
+            <div class="index-card__cover" style="background:var(--bg-elevated);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center">
+              <span style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted)">Próximamente</span>
+            </div>
+            <div class="index-card__body">
+              <span class="label">Nueva Marca</span>
+              <h2 class="heading" style="margin-top:0.5rem">Tu Marca Aquí</h2>
+              <p class="body-text">¿Quieres tu propio media kit interactivo? Agrega una nueva carpeta en /brands/ y sigue la misma estructura.</p>
+              <div class="index-card__footer">
+                <div style="display:flex;gap:0.5rem">
+                  <span class="tag">En desarrollo</span>
+                </div>
+                <div class="index-arrow">+</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Media Kit Studio — Sitio estático · Deploy en Vercel</p>
+    </div>
+  </footer>
+
+  <script src="/shared/js/core.js"></script>
+  <script>CoreUtils.initProgressBar();</script>
+</body>
+</html>
